@@ -96,6 +96,16 @@ def create_app(
 
     ledger.subscribe(_broadcast_event)
 
+    @app.get("/")
+    def root() -> dict[str, Any]:
+        return {
+            "service": "Dumroo TrustNet — AI Agent Network Registry",
+            "status": "ok",
+            "health": "/health",
+            "docs": "/docs",
+            "websocket": "/ws/events",
+        }
+
     @app.get("/health")
     def health() -> dict[str, Any]:
         with get_conn(db_path) as conn:
