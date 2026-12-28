@@ -16,5 +16,6 @@
 - **Dashboard offline status:** Top bar showed `ACTIVE` even when the FastAPI backend was unreachable. Fixed to show `OFFLINE` and a clear startup banner until `/api/overview` or WebSocket responds.
 
 ## What we changed or rejected
-- Rejected full blockchain/DID ledger and React frontend to stay within the 24-hour scope (documented in `docs/ONE_PAGER.md`).
+- Rejected a full blockchain/DID ledger to stay within the 24-hour scope — used self-certifying Ed25519 keys (`agent_id = sha256(public_key)[:16]`) + hash-chained JSONL log instead (documented in `docs/ONE_PAGER.md`).
+- Initially rejected a React frontend in favor of Streamlit, then intentionally upgraded to a Next.js 16 + `@xyflow/react` dashboard (`console-ui/`) to make live trust transitions, animated message edges, and attack results immediately legible for judges.
 - Added replay protection (`seen_nonces` table + timestamp window) on top of the signed message envelope.

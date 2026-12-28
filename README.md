@@ -20,6 +20,7 @@
 | **Backend Health Check** | [dumroo-trustnet-api.onrender.com/health](https://dumroo-trustnet-api.onrender.com/health) |
 | **Demo Video (Full HD — Google Drive)** | [Watch on Google Drive](https://drive.google.com/file/d/1ogoSzzJ4p85z8mJw0AwWI7W_C3-Uzy4j/view?usp=sharing) |
 | **Demo Video (Repo Copy — 8.9 MB)** | [`demo/Dumroo_TrustNet_Demo_Video.mp4`](demo/Dumroo_TrustNet_Demo_Video.mp4) |
+| **Proposal PDF (2-Page Report)** | [`docs/Dumroo_TrustNet_Proposal.pdf`](docs/Dumroo_TrustNet_Proposal.pdf) |
 | **One-Pager & Design Report** | [`docs/ONE_PAGER.md`](docs/ONE_PAGER.md) |
 | **AI Usage Log** | [`docs/AI_LOG.md`](docs/AI_LOG.md) |
 

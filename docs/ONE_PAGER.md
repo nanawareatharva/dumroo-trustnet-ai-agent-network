@@ -44,8 +44,8 @@
 
 - **No blockchain / DID ledger:** `agent_id = sha256(public_key)[:16]` gives self-certifying identity without burning 24h on ledger infra.
 - **No LLM-as-judge:** Deterministic citation/keyword verification makes the "bad work" test reproducible and offline-safe.
-- **No operator auth on local `/console/*` and `/api/console/*` endpoints:** Deliberate scope cut for a single-user local hackathon demo (CORS is restricted to `localhost`/`127.0.0.1`). A production deployment would gate override actions behind operator authentication (e.g., OIDC/mTLS).
-- **No multi-tenant cloud deployment:** One-command local startup (`start.bat` or `docker compose up`) keeps judge setup friction near zero.
+- **No operator auth on `/console/*` and `/api/console/*` endpoints:** Deliberate scope cut for a single-operator hackathon demo (deployed publicly on Vercel + Render with `CORS_ORIGINS` configurable). A production deployment would gate override actions behind operator authentication (e.g., OIDC/mTLS).
+- **No multi-tenant managed database:** Uses zero-setup SQLite + append-only hash-chained JSONL so anyone can inspect state or run `start.bat` / `docker compose up` effortlessly.
 
 ## 4. AI Log Summary
 
