@@ -1,0 +1,54 @@
+{
+  "agent-identity": {
+    "title": "Cryptographic Identity and Trust for Autonomous AI Agents",
+    "bullets": [
+      {
+        "id": "B1",
+        "fact": "Google's Agent2Agent (A2A) protocol standardizes agent discovery using signed JSON Agent Cards served at /.well-known/agent-card.json.",
+        "source": "fixture:a2a-spec-v1.0",
+        "keywords": ["agent2agent", "a2a", "agent-card", "discovery", "json"]
+      },
+      {
+        "id": "B2",
+        "fact": "Self-certifying Ed25519 keypairs bind an agent_id directly to sha256(public_key), preventing identity spoofing without requiring a blockchain ledger.",
+        "source": "fixture:ietf-agent-identity-draft",
+        "keywords": ["ed25519", "keypair", "sha256", "spoofing", "identity"]
+      },
+      {
+        "id": "B3",
+        "fact": "EigenTrust-inspired rater weighting scales each rating by the rater's own current trust score to resist Sybil ballot-stuffing clusters.",
+        "source": "fixture:stanford-eigentrust-2003",
+        "keywords": ["eigentrust", "rater", "weighting", "sybil", "trust"]
+      },
+      {
+        "id": "B4",
+        "fact": "Hash-chained append-only event logs give human operators a tamper-evident audit trail and instant kill-switch oversight.",
+        "source": "fixture:nist-ai-audit-2026",
+        "keywords": ["hash-chained", "audit", "human", "kill-switch", "tamper-evident"]
+      }
+    ]
+  },
+  "zero-trust-mesh": {
+    "title": "Zero-Trust Verification in Multi-Agent Meshes",
+    "bullets": [
+      {
+        "id": "B1",
+        "fact": "Every inter-agent message envelope is signed canonically using RFC 8785 deterministic JSON and verified before execution.",
+        "source": "fixture:rfc-8785-jcs",
+        "keywords": ["envelope", "canonical", "rfc", "signed", "verified"]
+      },
+      {
+        "id": "B2",
+        "fact": "Single-use nonces and strict timestamp windows block replay attacks across distributed agent inboxes.",
+        "source": "fixture:owasp-agentic-top10",
+        "keywords": ["nonce", "timestamp", "replay", "inboxes", "block"]
+      },
+      {
+        "id": "B3",
+        "fact": "New agents enter a probation tier capped at one concurrent task until they earn five verified completions.",
+        "source": "fixture:dumroo-trust-policy",
+        "keywords": ["probation", "concurrent", "verified", "five", "completions"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+services:
+  network:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+    volumes:
+      - ./data:/app/data
+      - ./keys:/app/keys
+    command: ["python", "run_demo.py", "--serve"]
+
+  console-ui:
+    build:
+      context: ./console-ui
+      args:
+        NEXT_PUBLIC_REGISTRY_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - network

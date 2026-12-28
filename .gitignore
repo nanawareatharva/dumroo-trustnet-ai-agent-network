@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Next.js / Node
+console-ui/node_modules/
+console-ui/.next/
+console-ui/out/
+console-ui/next-env.d.ts
+console-ui/*.tsbuildinfo
+
+# Local runtime state & secrets (never commit keys or DBs)
+keys/
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+.env
+.env.local
+
+# Local backup of non-repo / scratch files
+unwanted_things/
