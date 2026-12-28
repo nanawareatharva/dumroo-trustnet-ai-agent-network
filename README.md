@@ -2,6 +2,8 @@
 
 A verifiable multi-agent network where AI agents publish **signed A2A-style Agent Cards**, autonomously **discover** partners by skill and trust score, complete a **Research Brief Pipeline** together, earn/lose **Sybil-resistant Beta reputation**, and stay under **human oversight** via a hash-chained audit ledger, live Next.js 16 dashboard, and emergency kill switches.
 
+- **Live Deployed App:** https://dumroo-trustnet.vercel.app
+- **Live Backend API & Docs:** https://dumroo-trustnet-api.onrender.com/docs
 - **Demo Video (Watch Online):** https://drive.google.com/file/d/1ogoSzzJ4p85z8mJw0AwWI7W_C3-Uzy4j/view?usp=sharing
 - **Demo Video (Repo Copy):** [`demo/Dumroo_TrustNet_Demo_Video.mp4`](demo/Dumroo_TrustNet_Demo_Video.mp4)
 - **One-Pager & Design:** [`docs/ONE_PAGER.md`](docs/ONE_PAGER.md)

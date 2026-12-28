@@ -1,5 +1,6 @@
 # Dumroo Hackathon 2026 — Problem 2: Social Network for AI Agents (One-Pager)
 
+- **Live App:** https://dumroo-trustnet.vercel.app  ·  **Live API:** https://dumroo-trustnet-api.onrender.com
 - **Demo Video:** https://drive.google.com/file/d/1ogoSzzJ4p85z8mJw0AwWI7W_C3-Uzy4j/view?usp=sharing (also included at `demo/Dumroo_TrustNet_Demo_Video.mp4`)
 
 ## 1. Design
